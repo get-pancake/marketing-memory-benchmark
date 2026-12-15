@@ -2,13 +2,13 @@
   "schema": "marketing-memory-opus-challenge-companion-v4",
   "release_version": "1.0.0",
   "intended_public_repository": "https://github.com/get-pancake/marketing-memory-benchmark",
-  "kind": "tested_empirical_companion",
+  "kind": "empirical_release_candidate",
   "created_at": "2026-10-23T08:19:03.233763+00:00",
   "working_revision": "013bfe1b4e1cc6c30c96463883bcf6ece8324fa4",
   "frozen_experiment_revision": "54ac3c01c7df5a45d90a9bdfa15c873b99221716",
   "prior_integrated_experiment_revision": "61c57c67c1bb4d356ce5ea38672c522df6958138",
-  "core_payload_sha256": "b9e6ab8a34c89963ff0712a42d853e83357eed575bfa0175d143f20fd15e8a5f",
-  "clean_reproduction_verified": true,
+  "core_payload_sha256": "6514dba093f4f04f6ea7059625716d9d77398ebd0c2cd81f0ad38d1a939fdc1f",
+  "clean_reproduction_verified": false,
   "published": false,
   "paper_submitted": false,
   "publication_note": "Publication is not observed by this packaging command; verify live hosting separately.",
@@ -19,8 +19,8 @@
   "files": [
     {
       "path": ".github/workflows/checks.yml",
-      "bytes": 819,
-      "sha256": "5b4242d512f0c653d1a7c378496bb976875311b59fa8dda875e68f655d32b359"
+      "bytes": 835,
+      "sha256": "e8ec21b4673de7b6abda727e43fb1f65c909693107c5b87c1cfe3416ef8de59b"
     },
     {
       "path": ".gitignore",
@@ -181969,8 +181969,8 @@
     },
     {
       "path": "release/github-actions.yml",
-      "bytes": 819,
-      "sha256": "5b4242d512f0c653d1a7c378496bb976875311b59fa8dda875e68f655d32b359"
+      "bytes": 835,
+      "sha256": "e8ec21b4673de7b6abda727e43fb1f65c909693107c5b87c1cfe3416ef8de59b"
     },
     {
       "path": "release/history/v1/ACCEPTANCE.md",
