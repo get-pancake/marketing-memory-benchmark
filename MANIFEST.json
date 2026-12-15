@@ -3,11 +3,11 @@
   "release_version": "1.0.0",
   "intended_public_repository": "https://github.com/get-pancake/marketing-memory-benchmark",
   "kind": "tested_empirical_companion",
-  "created_at": "2026-10-23T08:19:03.233763+00:00",
-  "working_revision": "013bfe1b4e1cc6c30c96463883bcf6ece8324fa4",
+  "created_at": "2026-12-15T23:47:50.763316+00:00",
+  "working_revision": "76a444f871209f984ba502c06241f15459204e5c",
   "frozen_experiment_revision": "54ac3c01c7df5a45d90a9bdfa15c873b99221716",
   "prior_integrated_experiment_revision": "61c57c67c1bb4d356ce5ea38672c522df6958138",
-  "core_payload_sha256": "b9e6ab8a34c89963ff0712a42d853e83357eed575bfa0175d143f20fd15e8a5f",
+  "core_payload_sha256": "6514dba093f4f04f6ea7059625716d9d77398ebd0c2cd81f0ad38d1a939fdc1f",
   "clean_reproduction_verified": true,
   "published": false,
   "paper_submitted": false,
@@ -19,8 +19,8 @@
   "files": [
     {
       "path": ".github/workflows/checks.yml",
-      "bytes": 819,
-      "sha256": "5b4242d512f0c653d1a7c378496bb976875311b59fa8dda875e68f655d32b359"
+      "bytes": 835,
+      "sha256": "e8ec21b4673de7b6abda727e43fb1f65c909693107c5b87c1cfe3416ef8de59b"
     },
     {
       "path": ".gitignore",
@@ -181969,8 +181969,8 @@
     },
     {
       "path": "release/github-actions.yml",
-      "bytes": 819,
-      "sha256": "5b4242d512f0c653d1a7c378496bb976875311b59fa8dda875e68f655d32b359"
+      "bytes": 835,
+      "sha256": "e8ec21b4673de7b6abda727e43fb1f65c909693107c5b87c1cfe3416ef8de59b"
     },
     {
       "path": "release/history/v1/ACCEPTANCE.md",
@@ -182169,8 +182169,8 @@
     },
     {
       "path": "release/reproduction-records/clean-reproduction.json",
-      "bytes": 25909,
-      "sha256": "5b1a41f3cc36a60f4b9cf583ae2a1bdacd0a8d8cb37c2ef147d841f57b770eb9"
+      "bytes": 22651,
+      "sha256": "fbe6b676dc5a88e9392fceba5357aaa1a7d3d2eb338c65f3f04f6597b2463640"
     },
     {
       "path": "release/reproduction-records/context-budget-table.log",
@@ -182301,6 +182301,11 @@
       "path": "release/reproduction-records/paper.log",
       "bytes": 154,
       "sha256": "13a14ff6477970a08d1ed183c10ab5bf3bdbce4b0ee08ae897da36c527a466b7"
+    },
+    {
+      "path": "release/reproduction-records/pre-blacksmith/clean-reproduction.json",
+      "bytes": 25909,
+      "sha256": "5b1a41f3cc36a60f4b9cf583ae2a1bdacd0a8d8cb37c2ef147d841f57b770eb9"
     },
     {
       "path": "release/reproduction-records/public-payload-audit.json",
